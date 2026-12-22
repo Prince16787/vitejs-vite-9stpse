@@ -1,3 +1,5 @@
-# vitejs-vite-9stpse
+# Projets de Téo
 
-[Edit in StackBlitz next generation editor ⚡️](https://stackblitz.com/~/github.com/Prince16787/vitejs-vite-9stpse)
+- `lylos/` : boutique Lylos. Une page statique, sans build. Ouvrir `lylos/index.html`.
+  - Prix et lien de paiement : chercher `data-acheter` et `24,99` dans la page.
+  - Avant de faire de la publicité : compléter les mentions légales en bas de page.

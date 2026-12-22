@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>Lylos, râpe électrique pour les pieds</title>
+<meta name="claude:search" content="Page de vente de la râpe électrique pour les pieds Lylos. On passe la râpe sur une surface rugueuse pour la lisser, on lit le mode d'emploi et le contenu de la boîte, puis on commande. Tons bois clair, papier et brun. Boutique, landing page, fiche produit.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Râpe électrique pour les pieds : tête en sable de quartz, 2 vitesses, lumière LED, rechargeable par USB. 24,99 €, livraison comprise.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jost:wght@400;500&display=swap">
+<style>
+:root{color-scheme:light;--papier:#f8f1e4;--chene:#cfa982;--encre:#4a2a1b;--ruban:#1c1412;--cuivre:#e2a07c}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{margin:0;background:var(--papier);color:var(--encre);font:400 17px/1.55 Jost,"Century Gothic",Futura,sans-serif;overflow-x:clip}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--ruban);outline-offset:3px}
+h1,h2,h3,p,ul,ol,dl{margin:0;padding:0}
+h1,h2{font-weight:400;line-height:1.05;letter-spacing:-.015em;text-wrap:balance}
+h1{font-size:clamp(40px,6.2vw,76px)}
+h2{font-size:clamp(32px,4vw,50px)}
+h3{font-weight:500;font-size:21px;line-height:1.25}
+.large{max-width:1240px;margin:auto;padding-inline:clamp(18px,4vw,48px)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:54px;padding:0 28px;background:var(--ruban);color:var(--papier);text-decoration:none;font-weight:500;font-size:18px}
+.btn:hover{background:var(--encre)}
+
+header{position:sticky;top:0;z-index:5;background:var(--papier)}
+header .large{display:flex;align-items:center;justify-content:space-between;height:72px}
+header img{height:54px;display:block}
+header .btn{min-height:44px;padding:0 20px;font-size:16px}
+
+/* Héros : la surface rugueuse devient lisse sous la râpe */
+.heros{position:relative;min-height:min(760px,calc(100svh - 72px));display:flex;align-items:center;overflow:hidden;touch-action:pan-y;cursor:grab}
+.heros canvas{position:absolute;inset:0;width:100%;height:100%}
+.heros .large{position:relative;width:100%;padding-block:48px;pointer-events:none}
+.heros .large>*{max-width:560px}
+.heros a{pointer-events:auto}
+.heros p{font-size:20px;margin:22px 0 28px;max-width:430px}
+.heros small{display:block;font-size:16px;margin-top:14px}
+#rape{position:absolute;left:0;top:0;width:clamp(120px,17vw,215px);pointer-events:none;will-change:transform;filter:drop-shadow(0 18px 18px rgb(74 42 27/.32))}
+
+section{padding-block:clamp(64px,9vw,120px)}
+.gestes ol{list-style:none;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(24px,4vw,56px);margin-top:44px}
+.gestes li{border-top:2px solid var(--encre);padding-top:18px}
+.gestes li p{margin-top:8px}
+
+.boite{background:#fff}
+.boite .large{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(32px,6vw,90px);align-items:center}
+.boite img{width:100%;max-width:440px;display:block;margin:auto}
+dl{margin-top:28px}
+dl div{display:grid;grid-template-columns:130px minmax(0,1fr);gap:16px;padding:12px 0;border-bottom:1px solid #4a2a1b33}
+dt{font-weight:500}dd{margin:0}
+
+.prudence{background:var(--chene);color:var(--ruban)}
+.prudence .large,.infos .large{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);gap:clamp(24px,6vw,90px)}
+.prudence ul{padding-left:20px;font-size:19px}
+.prudence li+li{margin-top:8px}
+
+.achat{background:var(--encre);color:var(--papier)}
+.achat .large{display:flex;flex-wrap:wrap;gap:32px;align-items:end;justify-content:space-between}
+.achat p{margin-top:16px;max-width:460px}
+.achat .btn{background:var(--papier);color:var(--ruban);min-height:62px;padding:0 36px}
+.achat .btn:hover{background:var(--cuivre)}
+.achat :focus-visible{outline-color:var(--papier)}
+
+.infos article+article{margin-top:28px}
+footer{padding:32px 0 48px;border-top:1px solid #4a2a1b33;font-size:15px}
+footer img{height:60px;display:block;margin-bottom:18px}
+@media(max-width:760px){
+ .gestes ol,.boite .large,.prudence .large,.infos .large{grid-template-columns:minmax(0,1fr)}
+ .heros{align-items:flex-start;min-height:680px}
+ .heros .large{padding-top:36px;margin-top:0}
+ .achat .btn{width:100%}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header><div class="large">
+  <a href="#haut" aria-label="Lylos, haut de page"><img src="img/logo.svg" alt="Lylos." width="70" height="54"></a>
+  <a class="btn" data-acheter href="https://buy.stripe.com/bJe4gta6f3mv2KE4RX14401">Commander</a>
+</div></header>
+
+<main id="haut">
+<div class="heros" id="heros">
+  <canvas id="surface" aria-hidden="true"></canvas>
+  <div class="large">
+    <h1>Des pieds doux, sans quitter la maison</h1>
+    <p>La râpe électrique Lylos enlève la peau sèche des talons. Passe-la ici pour voir.</p>
+    <a class="btn" data-acheter href="https://buy.stripe.com/bJe4gta6f3mv2KE4RX14401">Commander, 24,99 €</a>
+    <small>Livraison comprise en France métropolitaine</small>
+  </div>
+  <svg id="rape" viewBox="0 0 200 300" aria-hidden="true">
+    <defs>
+      <linearGradient id="corps" x1="0" x2="1"><stop offset="0" stop-color="#d9d3cc"/><stop offset=".22" stop-color="#fff"/><stop offset=".7" stop-color="#fbf9f6"/><stop offset="1" stop-color="#c9c1b8"/></linearGradient>
+      <linearGradient id="rose" x1="0" x2="1"><stop offset="0" stop-color="#a9633f"/><stop offset=".35" stop-color="#f3c3a5"/><stop offset=".65" stop-color="#d98f69"/><stop offset="1" stop-color="#9c5736"/></linearGradient>
+      <linearGradient id="ombre" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-opacity=".45"/><stop offset=".35" stop-opacity="0"/><stop offset="1" stop-opacity=".55"/></linearGradient>
+      <pattern id="grain" width="22" height="22" patternUnits="userSpaceOnUse"><rect width="22" height="22" fill="#77767a"/><g fill="#a9a8ab"><circle cx="3" cy="4" r="1.3"/><circle cx="12" cy="8" r="1"/><circle cx="19" cy="3" r="1.2"/><circle cx="7" cy="15" r="1.2"/><circle cx="17" cy="17" r="1.4"/></g><g fill="#4b4a4e"><circle cx="8" cy="3" r="1.2"/><circle cx="16" cy="11" r="1.3"/><circle cx="2" cy="12" r="1"/><circle cx="12" cy="19" r="1.2"/></g></pattern>
+    </defs>
+    <rect x="42" y="10" width="116" height="66" rx="16" fill="url(#grain)"/><rect x="42" y="10" width="116" height="66" rx="16" fill="url(#ombre)"/>
+    <path fill="url(#corps)" d="M22 34C24 20 42 18 44 34C46 58 56 66 76 66H124C144 66 154 58 156 34C158 18 176 20 178 34C188 74 192 110 192 160C192 250 152 294 100 294S8 250 8 160C8 110 12 74 22 34Z"/>
+    <path fill="none" stroke="url(#rose)" stroke-width="6" d="M10 128Q100 162 190 128"/>
+    <rect x="80" y="178" width="40" height="42" rx="13" fill="url(#rose)"/><rect x="83" y="181" width="34" height="36" rx="11" fill="#eab396"/>
+  </svg>
+</div>
+
+<section class="gestes"><div class="large">
+  <h2>Trois gestes, le soir</h2>
+  <ol>
+    <li><h3>Commence pieds secs</h3><p>Lave tes pieds, puis sèche-les bien. Choisis la vitesse lente pour ta première fois.</p></li>
+    <li><h3>Passe sans appuyer</h3><p>Fais des allers-retours sur les talons, quelques secondes par zone. La lumière montre ce qu'il reste à faire.</p></li>
+    <li><h3>Rince et hydrate</h3><p>Enlève la poussière à l'eau tiède, puis mets ta crème habituelle. Nettoie la tête avec la brosse.</p></li>
+  </ol>
+</div></section>
+
+<section class="boite"><div class="large">
+  <img src="img/coffret.png" alt="La râpe blanche et cuivre devant sa boîte, avec la notice, le câble USB et la brosse de nettoyage" width="419" height="330">
+  <div>
+    <h2>Ce que tu reçois</h2>
+    <dl>
+      <div><dt>La râpe</dt><dd>Blanche, bague et bouton cuivrés, corps en ABS</dd></div>
+      <div><dt>La tête</dt><dd>Rouleau en sable de quartz</dd></div>
+      <div><dt>Vitesses</dt><dd>Deux : entretien et peau épaisse</dd></div>
+      <div><dt>Lumière</dt><dd>LED intégrée, dirigée vers le pied</dd></div>
+      <div><dt>Recharge</dt><dd>Batterie intégrée, câble USB fourni</dd></div>
+      <div><dt>Avec</dt><dd>Brosse de nettoyage et notice</dd></div>
+    </dl>
+  </div>
+</div></section>
+
+<section class="prudence"><div class="large">
+  <h2>Quand ne pas l'utiliser</h2>
+  <ul>
+    <li>Sur une plaie, une crevasse qui saigne, une verrue ou une peau irritée.</li>
+    <li>Si tu as du diabète, une mauvaise circulation ou moins de sensibilité aux pieds : demande d'abord à ton médecin ou à un podologue.</li>
+    <li>Arrête si la peau chauffe ou fait mal.</li>
+    <li>Garde l'appareil hors de portée des enfants et ne le plonge pas dans l'eau.</li>
+  </ul>
+</div></section>
+
+<section class="achat"><div class="large">
+  <div><h2>24,99 €, livraison comprise</h2><p>Une râpe, son câble et sa brosse. Le paiement se fait sur la page sécurisée de Stripe.</p></div>
+  <a class="btn" data-acheter href="https://buy.stripe.com/bJe4gta6f3mv2KE4RX14401">Commander la râpe</a>
+</div></section>
+
+<section class="infos"><div class="large">
+  <h2>Avant de commander</h2>
+  <div>
+    <article><h3>Quand vais-je la recevoir ?</h3><p>Sous 30 jours maximum. Le produit est expédié depuis la Chine et tu reçois un e-mail au moment de l'envoi.</p></article>
+    <article><h3>Et si je change d'avis ?</h3><p>Tu as 14 jours après la réception pour nous le dire, puis 14 jours pour la renvoyer. Les frais de retour sont à ta charge.</p></article>
+    <article><h3>Et si elle ne marche pas ?</h3><p>Tu bénéficies de la garantie légale de conformité pendant 2 ans : réparation ou remplacement, sinon remboursement.</p></article>
+    <article><h3>Livrez-vous outre-mer ?</h3><p>Pas pour l'instant : la râpe contient une batterie, et son transport y est réglementé.</p></article>
+  </div>
+</div></section>
+</main>
+
+<footer><div class="large">
+  <img src="img/logo.svg" alt="Lylos." width="78" height="60">
+  <!-- À COMPLÉTER avant toute publicité : ces mentions sont obligatoires. -->
+  <p>Mentions légales : vendeur, adresse, SIRET, e-mail de contact et médiateur de la consommation à compléter avant l'ouverture.</p>
+</div></footer>
+
+<script>
+{
+const zone=document.getElementById('heros'),cv=document.getElementById('surface'),x=cv.getContext('2d'),rape=document.getElementById('rape'),grain=document.getElementById('grain');
+const calme=matchMedia('(prefers-reduced-motion:reduce)').matches;
+let L=0,H=0,dernier=null,tour=0,anim=0,touche=false;
+
+// Surface rugueuse : fond chêne, squames et petites fissures
+function rugueux(){
+  const d=Math.min(devicePixelRatio||1,2);L=zone.clientWidth;H=zone.clientHeight;
+  cv.width=L*d;cv.height=H*d;x.setTransform(d,0,0,d,0,0);
+  x.globalCompositeOperation='source-over';x.fillStyle='#cfa982';x.fillRect(0,0,L,H);
+  let g=7;const r=()=>(g=g*16807%2147483647)/2147483647;
+  for(let i=0;i<L*H/70;i++){
+    const a=r()*L,b=r()*H,t=1+r()*5,o=r()*6.3;
+    x.fillStyle=r()>.5?'rgba(248,241,228,.34)':'rgba(120,76,46,.17)';
+    x.beginPath();x.ellipse(a,b,t,t*.45,o,0,6.3);x.fill();
+  }
+  x.strokeStyle='rgba(110,66,38,.3)';x.lineWidth=1;
+  for(let i=0;i<L*H/5200;i++){
+    let a=r()*L,b=r()*H,o=r()*6.3;x.beginPath();x.moveTo(a,b);
+    for(let k=0;k<4;k++){o+=r()-.5;a+=Math.cos(o)*11;b+=Math.sin(o)*11;x.lineTo(a,b)}x.stroke();
+  }
+}
+function lisser(a,b){
+  const R=rape.clientWidth*.52,p=dernier||[a,b],n=Math.max(1,Math.ceil(Math.hypot(a-p[0],b-p[1])/(R*.2)));
+  x.globalCompositeOperation='destination-out';
+  for(let i=1;i<=n;i++){
+    const u=p[0]+(a-p[0])*i/n,v=p[1]+(b-p[1])*i/n,g=x.createRadialGradient(u,v,R*.55,u,v,R);
+    g.addColorStop(0,'#000');g.addColorStop(1,'transparent');x.fillStyle=g;x.fillRect(u-R,v-R,R*2,R*2);
+  }
+  tour+=Math.hypot(a-p[0],b-p[1]);grain.setAttribute('patternTransform',`translate(0 ${tour%22})`);
+  dernier=[a,b];poser(a,b);
+}
+// Le rouleau (haut du dessin) reste sous le doigt
+function poser(a,b){
+  const w=rape.clientWidth;rape.style.transformOrigin=`${w/2}px ${w*.2}px`;
+  rape.style.transform=`translate(${a-w/2}px,${b-w*.2}px) rotate(-16deg)`;
+}
+const mobile=()=>L<=760;
+function trajet(t){
+  const m=mobile(),g=m?.14:.6,l=m?.62:.27,h=m?.66:.2,e=m?.1:.42;
+  return[L*(g+l*(.5-.5*Math.cos(t*Math.PI*5))),H*(h+e*t)];
+}
+function demarrer(){
+  cancelAnimationFrame(anim);rugueux();dernier=null;
+  if(calme){for(let i=0;i<=120;i++)lisser(...trajet(i/120));return}
+  let t0;const pas=t=>{t0??=t;const k=Math.min(1,(t-t0)/2800);lisser(...trajet(k));if(k<1&&!touche)anim=requestAnimationFrame(pas)};
+  poser(...trajet(0));anim=requestAnimationFrame(pas);
+}
+const suivre=e=>{
+  if(!touche){touche=true;cancelAnimationFrame(anim);dernier=null}
+  const r=zone.getBoundingClientRect();lisser(e.clientX-r.left,e.clientY-r.top);
+};
+zone.addEventListener('pointerdown',e=>{dernier=null;suivre(e)});
+zone.addEventListener('pointermove',suivre);
+zone.addEventListener('pointerleave',()=>dernier=null);
+const taille=new ResizeObserver(()=>{if(zone.clientWidth!==L||Math.abs(zone.clientHeight-H)>120){touche=false;demarrer()}});
+taille.observe(zone);
+}
+</script>
+</body>
+</html>
